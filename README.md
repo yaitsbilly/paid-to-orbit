@@ -1,7 +1,7 @@
 # Space — Orbital & Aerospace Sim
 
-> **Official Player Feedback, Bug Reports & Feature Tracker**  
-> *This public repository is dedicated to community feedback and issue tracking for Space (currently in active development).*
+> **Official Player Bug Tracker & Community Discussions**  
+> *This public repository is dedicated to bug reports (Issues) and community ideas & feedback (Discussions) for Space (currently in active development).*
 
 ---
 
@@ -45,21 +45,22 @@ Plan interplanetary transfers and orbital rendezvous using the interactive **Sol
 
 ---
 
-## Submit Feedback or Report a Bug
+## Where to Post Bugs, Ideas & Feedback
 
-You can submit directly using the forms below — or click **Feedback** from Space's **Main Menu** or **Pause Menu** to automatically pre-fill your game version, game mode, OS, GPU, and current scene:
+We use **Issues** for actionable bug reports and **Discussions** for ideas, feedback, and community threads. Clicking **Feedback** from Space's **Main Menu** or **Pause Menu** opens these directly (and auto-fills your game version, OS, GPU, and scene on Bug Reports):
 
-| What do you want to share? | Link |
-| :--- | :--- |
-| **Report a Bug** *(crashes, physics/orbital glitches, VAB issues, UI or visual bugs)* | [**Open Bug Report Form**](https://github.com/yaitsbilly/space-feedback/issues/new?template=bug_report.yml) |
-| **Request a Feature or Part** *(new parts, planets, missions, mechanics, QoL ideas)* | [**Open Feature Request Form**](https://github.com/yaitsbilly/space-feedback/issues/new?template=feature_request.yml) |
-| **General Feedback** *(playtest impressions, controls feel, balance, onboarding, audio)* | [**Open General Feedback Form**](https://github.com/yaitsbilly/space-feedback/issues/new?template=general_feedback.yml) |
-| **Browse Existing Reports** *(check if your bug or idea is already listed)* | [**View Open Issues**](https://github.com/yaitsbilly/space-feedback/issues) |
+| What do you want to share? | Where it goes | Link |
+| :--- | :--- | :--- |
+| **Report a Bug** *(crashes, physics/orbital glitches, VAB issues, UI or visual bugs)* | **Issues** | [**Open Bug Report Form**](https://github.com/yaitsbilly/space-feedback/issues/new?template=bug_report.yml) |
+| **Feature & Part Ideas** *(suggest or upvote new parts, planets, mechanics, QoL)* | **Discussions → Ideas** | [**Browse & Post Ideas**](https://github.com/yaitsbilly/space-feedback/discussions/categories/ideas) |
+| **General Feedback** *(playtest impressions, controls feel, balance, onboarding, audio)* | **Discussions → General** | [**Share General Feedback**](https://github.com/yaitsbilly/space-feedback/discussions/categories/general) |
+| **Show & Tell** *(share screenshots of your rockets, stations, planes & rovers)* | **Discussions → Show and Tell** | [**Show Your Builds**](https://github.com/yaitsbilly/space-feedback/discussions/categories/show-and-tell) |
+| **Open Bug Tracker** *(check if your bug is already reported)* | **Issues** | [**View Open Bugs**](https://github.com/yaitsbilly/space-feedback/issues) |
 
 ### Helpful Tips When Reporting a Bug
-1. **Check open issues first** — if someone already reported the same bug or idea, add a comment or thumbs-up reaction on their issue so everything stays in one place.
-2. **Use the in-game Feedback button when possible** — it pre-fills your Space version, OS, GPU, and scene, and includes an **Open Logs Folder** button so you can easily drag-and-drop `godot.log` or screenshots right into your report.
-3. **Include quick repro steps** — even 2–3 bullet points (craft/mode used + what you clicked or pressed) make bugs dramatically faster to track down and fix.
+1. **Check open issues first** — if someone already reported the same bug, add a comment or thumbs-up reaction on their issue so everything stays in one place.
+2. **Use the in-game Feedback button when possible** — it pre-fills your Space version, OS, GPU, and scene, and includes an **Open Logs** button so you can easily drag-and-drop `godot.log` or screenshots right into your report.
+3. **Only Title and What Happened are required** — quick repro steps or screenshots are always optional, though helpful whenever you have them!
 
 ---
 
