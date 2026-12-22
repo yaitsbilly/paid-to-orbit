@@ -1,1 +1,11 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Feature or Part Ideas (Discussions)
+    url: https://github.com/yaitsbilly/space-feedback/discussions/categories/ideas
+    about: Suggest new parts, planets, mechanics, or upvote ideas from other players.
+  - name: General Feedback & Community (Discussions)
+    url: https://github.com/yaitsbilly/space-feedback/discussions/categories/general
+    about: Share playtest impressions, balance notes, controls feel, or chat with other pilots.
+  - name: Show and Tell (Discussions)
+    url: https://github.com/yaitsbilly/space-feedback/discussions/categories/show-and-tell
+    about: Share screenshots of your rockets, spaceplanes, stations, rovers, and missions.
