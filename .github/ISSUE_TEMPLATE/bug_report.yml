@@ -12,8 +12,6 @@ body:
     attributes:
       label: Space Version
       placeholder: "e.g. v0.0.7 (Godot 4.8)"
-    validations:
-      required: true
   - type: dropdown
     id: game_mode
     attributes:
@@ -24,8 +22,6 @@ body:
         - Sandbox
         - Main Menu
         - Other
-    validations:
-      required: true
   - type: input
     id: system
     attributes:
@@ -46,8 +42,6 @@ body:
         1. Build or load craft ...
         2. Launch / click ...
         3. Observe ...
-    validations:
-      required: true
   - type: textarea
     id: attachments
     attributes:
