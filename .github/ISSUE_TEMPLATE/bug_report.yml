@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a crash, physics glitch, VAB issue, UI bug, or visual problem in Space.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in **Space**! Your version and system info below are auto-filled when opened from the game.
+  - type: input
+    id: version
+    attributes:
+      label: Space Version
+      placeholder: "e.g. v0.0.7 (Godot 4.8)"
+    validations:
+      required: true
+  - type: dropdown
+    id: game_mode
+    attributes:
+      label: Game Mode
+      options:
+        - Career
+        - Science
+        - Sandbox
+        - Main Menu
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System & Scene Info
+      placeholder: "OS | GPU | Renderer | Scene"
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Describe what went wrong and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Build or load craft ...
+        2. Launch / click ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots, Video, or godot.log (Optional)
+      description: Drag and drop screenshots or your godot.log file here (you can open the folder from the in-game Feedback menu).
