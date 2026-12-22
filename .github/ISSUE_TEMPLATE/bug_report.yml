@@ -1,16 +1,16 @@
 name: Bug Report
-description: Report a crash, physics glitch, VAB issue, UI bug, or visual problem in Space.
+description: Report a crash, physics glitch, VAB issue, UI bug, or visual problem in Paid to Orbit.
 title: "[Bug]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a bug in **Space**! Your version and system info below are auto-filled when opened from the game.
+        Thanks for reporting a bug in **Paid to Orbit**! Your version and system info below are auto-filled when opened from the game.
   - type: input
     id: version
     attributes:
-      label: Space Version
+      label: Game Version
       placeholder: "e.g. v0.0.7 (Godot 4.8)"
   - type: dropdown
     id: game_mode
