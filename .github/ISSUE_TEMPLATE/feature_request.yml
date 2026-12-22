@@ -1,0 +1,37 @@
+name: Feature or Part Request
+description: Suggest a new part, planet, mission, mechanic, or quality-of-life improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Space Version
+      placeholder: "e.g. v0.0.7 (Godot 4.8)"
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Rocket / Aircraft / Rover Parts
+        - Planets, Moons & Biomes
+        - Flight, Physics & Orbital Mechanics
+        - VAB / Building Tools
+        - Career, Contracts & Science
+        - UI, HUD & Controls
+        - Audio & Radio
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like added?
+      description: Describe the feature, part, or change you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this make Space better?
+      description: What problem does it solve or what new missions/gameplay would it enable?
