@@ -1,19 +1,19 @@
-# Space — Orbital & Aerospace Sim
+# Paid to Orbit
 
-> **Official Player Bug Tracker & Community Discussions**  
-> *This public repository is dedicated to bug reports (Issues) and community ideas & feedback (Discussions) for Space (currently in active development).*
-
----
-
-## About Space
-
-**Space** is an independent 3D aerospace, rocketry, and orbital simulation where you engineer your own craft, launch from a living coastal spaceport, master atmospheric and orbital flight, and explore a full star system of **16 playable worlds**.
-
-Whether you want to build a barebones sounding rocket to clear the Kármán line, pilot a spaceplane off Runway 09, dive a modular submarine in Harbor Cove, rove across alien craters, or run a full interplanetary space agency with relay networks and off-world fuel refineries — **Space** puts the whole aerospace sandbox in your hands.
+> **Official Hub — Releases, Bug Tracker & Community Discussions**  
+> *Paid to Orbit is currently in active development. Playable builds will be published under [Releases](https://github.com/yaitsbilly/paid-to-orbit/releases).*
 
 ---
 
-## What Space Offers
+## About Paid to Orbit
+
+**Paid to Orbit** is an independent 3D aerospace, rocketry, and orbital simulation where you engineer your own craft, launch from a living coastal spaceport, master atmospheric and orbital flight, and explore a full star system of **16 playable worlds**.
+
+Whether you want to build a barebones sounding rocket to clear the Kármán line, pilot a spaceplane off Runway 09, dive a modular submarine in Harbor Cove, rove across alien craters, or run a full interplanetary space agency with contracts, relay networks, and off-world fuel refineries — **Paid to Orbit** puts the whole aerospace sandbox in your hands.
+
+---
+
+## What Paid to Orbit Offers
 
 ### Build & Launch Almost Anything
 - **730+ Modular Parts across 29 Categories** — Command pods, crew habitats, fuel tanks, liquid/solid/ion/jet/propeller engines, wings and aero control surfaces, rover suspensions, marine hulls and submarine ballast systems, rotorcraft/airship components, science instruments, antennas, solar & nuclear power, drills, and ISRU refineries.
@@ -47,21 +47,21 @@ Plan interplanetary transfers and orbital rendezvous using the interactive **Sol
 
 ## Where to Post Bugs, Ideas & Feedback
 
-We use **Issues** for actionable bug reports and **Discussions** for ideas, feedback, and community threads. Clicking **Feedback** from Space's **Main Menu** or **Pause Menu** opens these directly (and auto-fills your game version, OS, GPU, and scene on Bug Reports):
+We use **Issues** for actionable bug reports and **Discussions** for ideas, feedback, and community threads. Clicking **Feedback** from Paid to Orbit's **Main Menu** or **Pause Menu** opens these directly (and auto-fills your game version, OS, GPU, and scene on Bug Reports):
 
 | What do you want to share? | Where it goes | Link |
 | :--- | :--- | :--- |
-| **Report a Bug** *(crashes, physics/orbital glitches, VAB issues, UI or visual bugs)* | **Issues** | [**Open Bug Report Form**](https://github.com/yaitsbilly/space-feedback/issues/new?template=bug_report.yml) |
-| **Feature & Part Ideas** *(suggest or upvote new parts, planets, mechanics, QoL)* | **Discussions → Ideas** | [**Browse & Post Ideas**](https://github.com/yaitsbilly/space-feedback/discussions/categories/ideas) |
-| **General Feedback** *(playtest impressions, controls feel, balance, onboarding, audio)* | **Discussions → General** | [**Share General Feedback**](https://github.com/yaitsbilly/space-feedback/discussions/categories/general) |
-| **Show & Tell** *(share screenshots of your rockets, stations, planes & rovers)* | **Discussions → Show and Tell** | [**Show Your Builds**](https://github.com/yaitsbilly/space-feedback/discussions/categories/show-and-tell) |
-| **Open Bug Tracker** *(check if your bug is already reported)* | **Issues** | [**View Open Bugs**](https://github.com/yaitsbilly/space-feedback/issues) |
+| **Report a Bug** *(crashes, physics/orbital glitches, VAB issues, UI or visual bugs)* | **Issues** | [**Open Bug Report Form**](https://github.com/yaitsbilly/paid-to-orbit/issues/new?template=bug_report.yml) |
+| **Feature & Part Ideas** *(suggest or upvote new parts, planets, mechanics, QoL)* | **Discussions → Ideas** | [**Browse & Post Ideas**](https://github.com/yaitsbilly/paid-to-orbit/discussions/categories/ideas) |
+| **General Feedback** *(playtest impressions, controls feel, balance, onboarding, audio)* | **Discussions → General** | [**Share General Feedback**](https://github.com/yaitsbilly/paid-to-orbit/discussions/categories/general) |
+| **Show & Tell** *(share screenshots of your rockets, stations, planes & rovers)* | **Discussions → Show and Tell** | [**Show Your Builds**](https://github.com/yaitsbilly/paid-to-orbit/discussions/categories/show-and-tell) |
+| **Open Bug Tracker** *(check if your bug is already reported)* | **Issues** | [**View Open Bugs**](https://github.com/yaitsbilly/paid-to-orbit/issues) |
 
 ### Helpful Tips When Reporting a Bug
 1. **Check open issues first** — if someone already reported the same bug, add a comment or thumbs-up reaction on their issue so everything stays in one place.
-2. **Use the in-game Feedback button when possible** — it pre-fills your Space version, OS, GPU, and scene, and includes an **Open Logs** button so you can easily drag-and-drop `godot.log` or screenshots right into your report.
+2. **Use the in-game Feedback button when possible** — it pre-fills your game version, OS, GPU, and scene, and includes an **Open Logs** button so you can easily drag-and-drop `godot.log` or screenshots right into your report.
 3. **Only Title and What Happened are required** — quick repro steps or screenshots are always optional, though helpful whenever you have them!
 
 ---
 
-*Thank you for flying Space — clear skies and clean orbital insertions!*
+*Thank you for flying Paid to Orbit — clear skies and clean orbital insertions!*
